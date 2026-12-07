@@ -1,0 +1,7 @@
+# security.txt für schiller.engineer nach RFC 9116
+# Ablage: https://schiller.engineer/.well-known/security.txt
+
+Contact: mailto:security@schiller.engineer
+Expires: 2027-12-31T23:59:00.000Z
+Preferred-Languages: de, en
+Canonical: https://schiller.engineer/.well-known/security.txt
